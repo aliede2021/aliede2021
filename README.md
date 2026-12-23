@@ -1,4 +1,12 @@
-## Hi there 👋
+### Hi, I'm Rita Aliede 👋
+
+I'm a **Technical Writer** and **Content Strategist** who turns complex app workflows, team processes, and digital tools into clear, step-by-step documentation.
+
+- 📝 **What I write:** User Guides, Standard Operating Procedures (SOPs), and Troubleshooting Guides
+- 💼 **Featured Work:** [Technical Writing Portfolio](https://github.com/aliede2021/Technical-writing-portfolio)
+- 🛠️ **Tools:** Markdown, GitHub, StackEdit, Canva, CapCut
+- 📫 **Reach me:** [ritaaliede271@gmail.com]
+
 
 <!--
 **aliede2021/aliede2021** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
